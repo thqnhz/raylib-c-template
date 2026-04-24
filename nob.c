@@ -5,8 +5,9 @@
 #define SRC_DIR "src/"
 #define BUILD_DIR "build/"
 
-#define RAYLIB_SRC "thirdparty/raylib-5.5/src/"
+#define RAYLIB_SRC "thirdparty/raylib-6.0/src/"
 
+// TODO: CHANGE THIS
 #define APP_NAME "App"
 
 static bool build_raylib(void) {

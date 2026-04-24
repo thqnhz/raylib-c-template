@@ -1,7 +1,15 @@
-#include <stdio.h>
+#include "../include/raylib.h"
 
 int main() {
-    printf("Hello, world!");
+    InitWindow(800, 600, "Hello World!");
+
+    while (!WindowShouldClose()) {
+        BeginDrawing();
+        ClearBackground(RAYWHITE);
+        EndDrawing();
+    }
+
+    CloseWindow();
     return 0;
 }
 
