@@ -1,0 +1,13 @@
+CompileFlags:
+  # This is kinda hacky unfortunately
+  # Basically make it so you can get correct angled import resolve
+  # Example in src/main.c #include <raylib.h>
+  # will correctly resolve to thirdparty/raylib-6.0/src
+
+  # Add more if you want to go deeper
+  Add: [
+  # -std=c++23
+    -I../thirdparty/raylib-6.0/src,
+    -I../../thirdparty/raylib-6.0/src,
+    -I../../../thirdparty/raylib-6.0/src,
+  ]

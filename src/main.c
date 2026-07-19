@@ -1,15 +1,14 @@
-#include "../include/raylib.h"
+#include <raylib.h>
 
 int main() {
-    InitWindow(800, 600, "Hello World!");
+  InitWindow(800, 600, "Hello World!");
 
-    while (!WindowShouldClose()) {
-        BeginDrawing();
-        ClearBackground(RAYWHITE);
-        EndDrawing();
-    }
+  while (!WindowShouldClose()) {
+    BeginDrawing();
+    ClearBackground(RAYWHITE);
+    EndDrawing();
+  }
 
-    CloseWindow();
-    return 0;
+  CloseWindow();
+  return 0;
 }
-
